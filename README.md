@@ -29,7 +29,7 @@ I'm a **software architect with 8 years of hands-on engineering** — the kind w
 - **Sketch → production, at scale.** I've built and maintained a company's **largest flagship codebase** serving **thousands of concurrent users**, and now run a production platform spanning a mobile app, a federated web super-app, and 10+ services.
 - **Fluent in large, unfamiliar codebases.** I trace a single request browser → front-end state → API contract → service → database → external integration to find the *real* cause — not the symptom.
 - **Security is part of the design, not a patch.** OAuth 2.1 / OIDC, per-tenant row-level isolation, input validation at every boundary, CSP/rate-limiting, secrets management, and hardening against OWASP-class issues.
-- **AI-native by practice.** I build *with* LLMs and build the *platforms* that run them — MCP tool ecosystems, agentic servers, RAG — behind an AI-assisted review pipeline I engineered myself.
+- **AI-native by practice.** I also built *with* LLMs and build the *platforms* that run them — MCP tool ecosystems, agentic servers, RAG — behind an AI-assisted review pipeline I engineered myself.
 - **I turn human hours into a software factory.** I treat my own pipeline as a product: custom harnesses, skills, hooks, guards and review loops let a small team (or one engineer + agents) ship like a large one — **more throughput, less manual intervention, fewer tokens per change.**
 
 <table>
