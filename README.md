@@ -2,12 +2,11 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3400&pause=1000&center=true&vCenter=true&width=880&height=42&color=38BDF8&lines=Software+Architect+%7C+Hands-on+across+the+full+stack;8+years+taking+products+from+sketch+to+production;Harness+engineer+%E2%80%94+I+build+the+guards+that+catch+the+bugs;Turning+human+engineering+hours+into+an+AI+software+factory;React+%C2%B7+React+Native+%C2%B7+Node.js+%C2%B7+TypeScript+%C2%B7+GraphQL+%C2%B7+MCP" alt="Software Architect — hands-on full-stack, harness & software-factory engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:5E5CE6,50:BF5AF2,100:64D2FF&text=Software%20Architect%20%7C%20Founding%20Engineer&fontColor=F5F5F7&fontSize=38&fontAlignY=40&desc=Hands-on%20across%20the%20full%20stack%20%E2%80%94%20Harness%20and%20Software-Factory%20Engineer&descSize=17&descAlignY=59&animation=fadeIn" alt="Software Architect · Founding Engineer · Harness & Software-Factory Engineer" />
 
-# Trideep Kumar Das
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3400&pause=1000&center=true&vCenter=true&width=860&height=40&color=64D2FF&lines=8+years+taking+products+from+sketch+to+production;Harness+engineer+%E2%80%94+I+build+the+guards+that+catch+the+bugs;Turning+human+engineering+hours+into+an+AI+software+factory;React+%C2%B7+React+Native+%C2%B7+Node.js+%C2%B7+TypeScript+%C2%B7+GraphQL+%C2%B7+MCP" alt="rotating taglines" />
 
-**Software Architect · Founding Engineer · Harness & Software-Factory Engineer**<br/>
-I design large systems, write the code that ships them, and build the harnesses that keep them honest.
+**I design large systems, write the code that ships them, and build the harnesses that keep them honest.**
 
 <p>
   <a href="https://linkedin.com/in/trideep-das-817962133"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -140,8 +139,10 @@ I treat my development pipeline as a product. Rather than hand-review every diff
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=trdp30&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=tokyonight" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trdp30&layout=compact&hide_border=true&langs_count=8&theme=tokyonight" alt="Top languages" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=trdp30&theme=tokyonight" alt="GitHub profile summary" />
+
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=trdp30&theme=tokyonight" alt="Top languages by repo" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=trdp30&theme=tokyonight" alt="Most-used languages" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=trdp30&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 
