@@ -2,11 +2,12 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3400&pause=1000&center=true&vCenter=true&width=860&height=42&color=38BDF8&lines=Software+Architect+%7C+Hands-on+across+the+full+stack;8+years+taking+products+from+sketch+to+production;Designing+systems%2C+writing+the+code%2C+owning+them+live;React+%C2%B7+React+Native+%C2%B7+Node.js+%C2%B7+TypeScript+%C2%B7+GraphQL;AI-native+platforms+%C2%B7+MCP+%C2%B7+multi-tenant+SaaS" alt="Software Architect — hands-on full-stack" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3400&pause=1000&center=true&vCenter=true&width=880&height=42&color=38BDF8&lines=Software+Architect+%7C+Hands-on+across+the+full+stack;8+years+taking+products+from+sketch+to+production;Harness+engineer+%E2%80%94+I+build+the+guards+that+catch+the+bugs;Turning+human+engineering+hours+into+an+AI+software+factory;React+%C2%B7+React+Native+%C2%B7+Node.js+%C2%B7+TypeScript+%C2%B7+GraphQL+%C2%B7+MCP" alt="Software Architect — hands-on full-stack, harness & software-factory engineer" />
 
 # Trideep Kumar Das
 
-**Software Architect & Founding Engineer** &nbsp;·&nbsp; I design large systems, write the code that ships them, and own them in production.
+**Software Architect · Founding Engineer · Harness & Software-Factory Engineer**<br/>
+I design large systems, write the code that ships them, and build the harnesses that keep them honest.
 
 <p>
   <a href="https://linkedin.com/in/trideep-das-817962133"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -29,6 +30,7 @@ I'm a **software architect with 8 years of hands-on engineering** — the kind w
 - **Fluent in large, unfamiliar codebases.** I trace a single request browser → front-end state → API contract → service → database → external integration to find the *real* cause — not the symptom.
 - **Security is part of the design, not a patch.** OAuth 2.1 / OIDC, per-tenant row-level isolation, input validation at every boundary, CSP/rate-limiting, secrets management, and hardening against OWASP-class issues.
 - **AI-native by practice.** I build *with* LLMs and build the *platforms* that run them — MCP tool ecosystems, agentic servers, RAG — behind an AI-assisted review pipeline I engineered myself.
+- **I turn human hours into a software factory.** I treat my own pipeline as a product: custom harnesses, skills, hooks, guards and review loops let a small team (or one engineer + agents) ship like a large one — **more throughput, less manual intervention, fewer tokens per change.**
 
 <table>
 <tr>
@@ -97,6 +99,20 @@ flowchart LR
 | **An AI "software factory"** | Engineered an AI-assisted pipeline — harnesses, custom skills, hooks, guards, review loops — that creates, solves, and **reviews AI-generated code for correctness, performance, security & maintainability**. |
 | **Quality as a system** | **85%+ test coverage**, **70% fewer production bugs**, GitHub Actions CI/CD, feature flags & staged rollouts; a clean-record app launch with zero blocker/high/medium defects and no rollbacks. |
 | **Engineering leadership** | Led & mentored a remote team of **7–10 for 4+ years** while staying hands-on; code-review & design standards **adopted across 3 teams**. |
+
+---
+
+### The software factory — shipping more with less
+
+I treat my development pipeline as a product. Rather than hand-review every diff, I've built an **AI-assisted "software factory"** — harnesses, custom skills, hooks, guards, validators and review loops — so the machine handles the repetitive engineering and human hours go only where judgment is needed. The outcome: **higher throughput, less manual intervention, and lower token cost per change.**
+
+- **🎯 Design-fidelity harness** — a centralized design-token system (4px baseline, light/dark) where *every* style value comes from a token, never a hardcoded number — so **"16px in Figma" never ships as "14px in the build."** &nbsp;→&nbsp; [*The harness that catches it*](https://medium.com/@trdp30/16px-in-figma-14px-in-the-build-the-harness-that-catches-it-ca2aad3b50fe)
+- **🔒 Behavior harness** — a hermetic runtime audit of every Redux slice & saga (loading flags, Sentry on every failure path, throw-safe callbacks) running hundreds of contracts in seconds, with baseline-aware results that tell *regressed* apart from *crashed* apart from *didn't-run*.
+- **⚖️ Change-scoped gates** — hooks that **"spend only what a change can earn"**: a check runs only against the code a change can actually break, keeping CI time and token spend proportional to the work.
+- **🤖 AI code review in the loop** — a review agent plus schema / GraphQL / architecture / phase-completion validators grade AI-generated code for correctness, performance, security and maintainability *before* it merges. &nbsp;→&nbsp; [*Closing the loop*](https://medium.com/@trdp30/closing-the-loop-7d2bfdb7180b)
+- **🌳 Worktree-per-ticket** — each ticket builds in an isolated git worktree carrying its own harness, so many streams of work (and many agents) progress in parallel without colliding.
+
+> The point isn't automation for its own sake — it's **converting manual engineering hours into a repeatable, guard-railed, low-cost pipeline** that still passes a senior engineer's bar.
 
 ---
 
