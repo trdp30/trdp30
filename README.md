@@ -32,7 +32,7 @@ I'm a software architect with 8 years of hands-on engineering. I draw the system
 ## System architecture
 
 <div align="center">
-<img src="./assets/architecture.svg" alt="System architecture: Clients, API + Agents, Services, Data" width="420" />
+<a href="https://localityai.in/" title="Open LocalityAI"><img src="./assets/architecture.svg" alt="System architecture: Clients, API + Agents, Services, Data" width="420" /></a>
 </div>
 
 LocalityAI is an AI-native, multi-tenant marketplace SaaS I founded and built solo. One platform, a 46-type business taxonomy (clinics, ecommerce, car care, rentals, parlors, dairy), discoverable and bookable by conversation.
@@ -101,6 +101,47 @@ I treat my development pipeline as a product. Rather than hand-review every diff
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=trdp30&hide_border=true&background=0A1322&stroke=1B3A52&ring=39C5CF&fire=39C5CF&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=39C5CF&sideLabels=5E7D90&dates=5E7D90&dayLabels=5E7D90" alt="GitHub streak" />
 
 </div>
+
+## Dig deeper
+
+<details>
+<summary><b>Architecture decisions I'd defend</b></summary>
+
+<br/>
+
+**LocalityAI — the agentic surface**
+- *Chose:* stream every tool step to the UI over SSE, so progress is visible instead of a hung spinner. Zod at every tool boundary, so a hallucinated field is a typed rejection the model can recover from, not a bad query hitting Postgres. Progressive search radius (5→7→10→20 km) with geocoding fallback, because an empty result set is the worst agent outcome.
+- *Turned down:* proprietary per-vendor function-calling (MCP made the tool layer the product, the chat client a detail). A monolithic tool server (chose domain-scoped libraries composed at the host). Prompt-based guardrails (anything that checks for the *appearance* of compliance is not a guardrail).
+- *Would change:* design the tool taxonomy up front. Around 47 tools the model started confidently picking plausible-but-wrong ones; selection accuracy degrades before you run out of tools.
+
+**Talview — Ember.js to React**
+- *Chose:* an incremental strangler on Module Federation (Rspack) in an Nx monorepo, so Ember and React ran side by side while the product kept shipping. Hand-rolled the routing, shared-dependency, and state-boundary patterns, because nothing off the shelf handled the coexistence.
+- *Turned down:* a big-bang rewrite (it trades a known bottleneck for an unbounded one). Sharing state through globals (boundaries became explicit contracts, which kept the coexistence debuggable).
+- *Would change:* lock the shared-dependency contract into one versioned package before the first remote shipped.
+
+</details>
+
+<details>
+<summary><b>Selected projects</b></summary>
+
+<br/>
+
+- **Jatayat** — real-time transportation tracking. React Native, GraphQL, Firebase, PostgreSQL, native Android (Kotlin) geospatial modules with sub-second location updates.
+- **Multi-tenant clinic booking** — React, Module Federation (Rsbuild), Hasura DDN, Node.js. Real-time queue management via PostgreSQL triggers; Lambda connectors for booking validation and tenant isolation.
+- **MCP host-aggregator** — Express, JSON-RPC 2.0 over HTTP/SSE. Composes clinic/tenant/booking tool libraries into one endpoint; 240+ tests per library.
+- **Generative UI MCP server** — Google A2UI protocol (in progress). The agent returns a live, interactive booking calendar instead of text.
+- **Livy** (Talview) — RAG on the Anthropic SDK, exposing retrieval and actions as MCP tools so Claude answers grounded questions over live product data.
+
+</details>
+
+<details>
+<summary><b>What I'm looking for</b></summary>
+
+<br/>
+
+Architect, founding, or staff-level roles where I stay hands-on: AI-native products, platform and infrastructure, or zero-to-one builds. 100% remote, comfortable across global and EU time zones. I'm most useful where the problem is ambiguous, the codebase is large, and someone has to own it end to end.
+
+</details>
 
 ## Contact
 
