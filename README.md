@@ -141,8 +141,7 @@ I treat my development pipeline as a product. Rather than hand-review every diff
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=trdp30&theme=nord_dark" alt="GitHub profile summary" />
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=trdp30&theme=nord_dark" alt="Top languages by repo" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=trdp30&theme=nord_dark" alt="Most-used languages" />
+<img width="100%" src="./assets/languages.svg" alt="Language footprint — JavaScript, CSS, TypeScript, HTML across public repositories" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=trdp30&hide_border=true&background=2E3440&stroke=434C5E&ring=0A84FF&fire=0A84FF&currStreakNum=ECEFF4&sideNums=ECEFF4&currStreakLabel=64D2FF&sideLabels=88C0D0&dates=81A1C1&dayLabels=88C0D0" alt="GitHub streak" />
 
