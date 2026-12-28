@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:5E5CE6,50:BF5AF2,100:64D2FF&text=Software%20Architect%20%7C%20Founding%20Engineer&fontColor=F5F5F7&fontSize=38&fontAlignY=40&desc=Hands-on%20across%20the%20full%20stack%20%E2%80%94%20Harness%20and%20Software-Factory%20Engineer&descSize=17&descAlignY=59&animation=fadeIn" alt="Software Architect · Founding Engineer · Harness & Software-Factory Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&color=0:0A84FF,100:64D2FF&text=Software%20Architect%20%7C%20Founding%20Engineer&fontColor=F5F5F7&fontSize=38&fontAlignY=40&desc=Hands-on%20across%20the%20full%20stack%20%E2%80%94%20Harness%20and%20Software-Factory%20Engineer&descSize=17&descAlignY=59&animation=fadeIn" alt="Software Architect · Founding Engineer · Harness & Software-Factory Engineer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3400&pause=1000&center=true&vCenter=true&width=860&height=40&color=64D2FF&lines=8+years+taking+products+from+sketch+to+production;Harness+engineer+%E2%80%94+I+build+the+guards+that+catch+the+bugs;Turning+human+engineering+hours+into+an+AI+software+factory;React+%C2%B7+React+Native+%C2%B7+Node.js+%C2%B7+TypeScript+%C2%B7+GraphQL+%C2%B7+MCP" alt="rotating taglines" />
 
@@ -139,12 +139,12 @@ I treat my development pipeline as a product. Rather than hand-review every diff
 
 <div align="center">
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=trdp30&theme=tokyonight" alt="GitHub profile summary" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=trdp30&theme=nord_dark" alt="GitHub profile summary" />
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=trdp30&theme=tokyonight" alt="Top languages by repo" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=trdp30&theme=tokyonight" alt="Most-used languages" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=trdp30&theme=nord_dark" alt="Top languages by repo" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=trdp30&theme=nord_dark" alt="Most-used languages" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=trdp30&hide_border=true&theme=tokyonight" alt="GitHub streak" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=trdp30&hide_border=true&background=2E3440&stroke=434C5E&ring=0A84FF&fire=0A84FF&currStreakNum=ECEFF4&sideNums=ECEFF4&currStreakLabel=64D2FF&sideLabels=88C0D0&dates=81A1C1&dayLabels=88C0D0" alt="GitHub streak" />
 
 <sub><i>Consistency over targets — the contribution graph is just what focused, disciplined engineering looks like, added up.</i></sub>
 
